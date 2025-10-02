@@ -1,0 +1,31 @@
+[font]
+size = 13
+
+[font.normal]
+family = "Liga SFMono Nerd Font"
+style = "Regular"
+
+[font.bold]
+family = "Liga SFMono Nerd Font"
+style = "Bold"
+
+[font.italic]
+family = "Liga SFMono Nerd Font"
+style = "Italic"
+
+[window]
+dynamic_title = false
+decorations = "Buttonless"
+startup_mode = "Maximized"
+opacity = 0.8
+blur = true
+
+[window.padding]
+x = 10
+y = 7
+
+[general]
+# themes from https://github.com/alacritty/alacritty-theme
+
+import = ["~/.config/alacritty/themes/themes/one_dark.toml"]
+
